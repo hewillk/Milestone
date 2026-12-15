@@ -278,6 +278,13 @@
 - [mdspan.mdspan.overview] [4569](https://cplusplus.github.io/LWG/issue4569)
 - [view.interface] [4573](https://cplusplus.github.io/LWG/issue4573)
 - [view.interface] [4577](https://cplusplus.github.io/LWG/issue4577)
+- [range.join.view] [4597](https://cplusplus.github.io/LWG/issue4597)
+- [range.any.general] [4648](https://cplusplus.github.io/LWG/issue4648)
+- [range.any.iterator] [4649](https://cplusplus.github.io/LWG/issue4649)
+- [range.any.iterator] [4650](https://cplusplus.github.io/LWG/issue4650)
+- [range.any.iterator] [4651](https://cplusplus.github.io/LWG/issue4651)
+- [range.any.class] [4655](https://cplusplus.github.io/LWG/issue4655)
+
 
 
 
